@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">NammaKelsa</string>
+    <string name="app_subtitle">Connecting Local Workers</string>
+    <string name="welcome_title">Welcome to NammaKelsa</string>
+    <string name="welcome_description">Find skilled local workers easily</string>
+    <string name="welcome_footer">Namma Kelsa - Local Jobs, Local People</string>
+    <string name="btn_find_workers">Find Workers</string>
+    <string name="btn_worker_login">Worker Login</string>
+    <string name="btn_admin_login">Admin Login</string>
+</resources>

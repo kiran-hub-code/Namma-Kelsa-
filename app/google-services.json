@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "312817924237",
+    "project_id": "nammakelsa-b6c5a",
+    "storage_bucket": "nammakelsa-b6c5a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312817924237:android:209de0f6dbea20de88cac4",
+        "android_client_info": {
+          "package_name": "com.nammakelsa.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmPraJAEqZeXhtUgDuJh2S4I7vFY1ZktI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
